@@ -1,0 +1,36 @@
+.status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+}
+.present {
+  background: #e9f8f0;
+  color: #238653;
+}
+.late {
+  background: #fff4df;
+  color: #ad7411;
+}
+.absent {
+  background: #fdecec;
+  color: #c0392b;
+}
+.filters {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+.fake {
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 8px;
+  padding: 12px;
+  color: #65728a;
+  flex: 1;
+}
+@media (max-width: 680px) {
+  .filters {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Good morning, Rover | Smart Campus</title>
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/sidebar.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+    <link rel="stylesheet" href="../css/sections.css" />
+    <link rel="stylesheet" href="../css/attendance.css" />
+    <link rel="stylesheet" href="../css/reports.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="side">
+        <a class="brand" href="dashboard.html"
+          >Smart Campus<small>Teacher Portal</small></a
+        >
+
+        <nav>
+          <a class="active" href="dashboard.html">Dashboard</a>
+          <a href="sections.html">My Sections</a>
+          <a href="attendance.html">Attendance</a>
+          <a href="reports.html">Reports</a><a href="credits.html">Credits</a>
+        </nav>
+        <div class="profile">Rover<small>Teacher</small></div>
+      </aside>
+
+      <main class="main">
+        <header class="top">
+          <div>
+            <p class="eyebrow">TEACHER PORTAL</p>
+            <h1>Good morning, Rover</h1>
+            <p class="muted">Here is an overview of your assigned sections.</p>
+          </div>
+          <span class="pill">Teacher account</span>
+        </header>
+
+        <section class="stats">
+          <article class="stat">
+            <span>Assigned sections</span><strong>3</strong
+            ><span>Grade 11 and Grade 12</span>
+          </article>
+
+          <article class="stat">
+            <span>Total students</span><strong>135</strong>
+            <span>Across your sections</span>
+          </article>
+
+          <article class="stat">
+            <span>Present today</span><strong>118</strong>
+            <span>17 absent across sections</span>
+          </article>
+        </section>
+
+        <div class="heading">
+          <div>
+            <h2>My sections</h2>
+            <p class="muted">Your assigned classes appear here.</p>
+          </div>
+          <a class="link" href="sections.html">View all</a>
+        </div>
+
+        <section class="cards">
+          <article class="card">
+            <div class="cardtop">
+              <span class="tag">Grade 12</span><span class="code">ICT-A</span>
+            </div>
+
+            <h3>TVL-ICT CP A</h3>
+            <p class="muted">45 students · Room 204</p>
+            <div class="progress"><i style="width: 91%"></i></div>
+            <div class="cardbottom">
+              <span>41 present · 4 absent</span>
+              <a href="section-ict-a.html">View section</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cardtop">
+              <span class="tag">Grade 12</span><span class="code">ICT-B</span>
+            </div>
+            <h3>TVL-ICT CP B</h3>
+            <p class="muted">45 students · Room 205</p>
+            <div class="progress"><i style="width: 89%"></i></div>
+            <div class="cardbottom">
+              <span>40 present · 5 absent</span>
+              <a href="section-ict-b.html">View section</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cardtop">
+              <span class="tag">Grade 11</span><span class="code">ICT-C</span>
+            </div>
+            <h3>TVL-ICT CP C</h3>
+            <p class="muted">45 students · Room 106</p>
+            <div class="progress"><i style="width: 82%"></i></div>
+            <div class="cardbottom">
+              <span>37 present · 8 absent</span>
+              <a href="section-ict-c.html">View section</a>
+            </div>
+          </article>
+        </section>
+
+        <section class="panel">
+          <h2>Recent attendance activity</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Student</th>
+                <th>Section</th>
+                <th>Time</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Hiyuki</td>
+                <td>ICT-A</td>
+                <td>7:32 AM</td>
+                <td><span class="status present">Present</span></td>
+              </tr>
+
+              <tr>
+                <td>Suisui</td>
+                <td>ICT-B</td>
+                <td>7:35 AM</td>
+                <td><span class="status present">Present</span></td>
+              </tr>
+
+              <tr>
+                <td>Chisa</td>
+                <td>ICT-C</td>
+                <td>7:48 AM</td>
+                <td><span class="status late">Late</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+.stat span {
+  color: #7b879c;
+  font-size: 12px;
+}
+.stat strong {
+  display: block;
+  font-size: 30px;
+  margin: 12px 0 5px;
+}

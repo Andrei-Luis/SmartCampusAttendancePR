@@ -1,0 +1,108 @@
+.pill,
+.tag {
+  background: #edf1ff;
+  color: #315efb;
+  border-radius: 20px;
+  padding: 7px 11px;
+  font-size: 11px;
+  font-weight: bold;
+  height: max-content;
+}
+.stat,
+.card,
+.panel {
+  background: white;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 21px;
+}
+.cardbottom a,
+.link {
+  color: #315efb;
+  font-weight: bold;
+}
+.panel {
+  margin: 20px 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+th {
+  font-size: 10px;
+  color: #8995a9;
+  text-transform: uppercase;
+  padding: 12px;
+  border-bottom: 1px solid #e8edf4;
+}
+td {
+  font-size: 12px;
+  padding: 15px 12px;
+  border-bottom: 1px solid #f0f2f6;
+}
+.person {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #f0f2f6;
+  color: #315efb;
+  font-size: 13px;
+  font-weight: bold;
+}
+.warning {
+  background: #fff4df;
+  color: #ad7411;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 14px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.btn {
+  display: inline-block;
+  background: #eef2ff;
+  color: #315efb;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+.full {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+}
+.note {
+  background: #f7f9fc;
+  padding: 13px;
+  border-radius: 8px;
+  color: #8793a8;
+  font-size: 11px;
+  margin-top: 18px;
+}
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #101c35, #294b83);
+  padding: 20px;
+}
+.welcome {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  width: min(100%, 410px);
+  text-align: center;
+}
+.welcome .btn {
+  background: #315efb;
+  color: white;
+}
+@media (max-width: 680px) {
+  .pill {
+    display: inline-block;
+    margin-top: 12px;
+  }
+}

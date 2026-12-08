@@ -1,0 +1,64 @@
+.side {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 230px;
+  background: #101c35;
+  color: white;
+  padding: 26px 18px;
+  display: flex;
+  flex-direction: column;
+}
+.brand {
+  font-size: 17px;
+  font-weight: bold;
+  margin: 0 8px 40px;
+}
+.brand small,
+.profile small {
+  display: block;
+  color: #aab5ca;
+  font-size: 11px;
+  margin-top: 5px;
+}
+nav {
+  display: grid;
+  gap: 7px;
+}
+nav a {
+  padding: 13px;
+  border-radius: 8px;
+  color: #b7c2d7;
+  font-weight: bold;
+}
+nav a:hover,
+nav a.active {
+  background: #293b60;
+  color: white;
+}
+.profile {
+  margin-top: auto;
+  border-top: 1px solid #34415b;
+  padding: 18px 8px 0;
+  font-weight: bold;
+}
+@media (max-width: 680px) {
+  .side {
+    position: static;
+    width: auto;
+    padding: 16px;
+  }
+  .brand {
+    margin: 0 6px 16px;
+  }
+  nav {
+    display: flex;
+    overflow: auto;
+  }
+  nav a {
+    white-space: nowrap;
+    padding: 10px;
+  }
+  .profile {
+    display: none;
+  }
+}
