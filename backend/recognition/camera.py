@@ -1,29 +1,11 @@
-import sys
-from pathlib import Path
-import cv2
+CAMERA_DEVICE_INDEX = 1
 
-projectRoot = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(projectRoot))
 
-from backend.recognition.face_detection import detectFaces
+def main(argv=None):
+    from backend.recognition.kiosk import main as run_kiosk
 
-videoCapture = cv2.VideoCapture(2)
+    run_kiosk(argv, camera_index=CAMERA_DEVICE_INDEX)
 
-while True:
-    ret, frame = videoCapture.read()
 
-    if not ret:
-        print("Camera cannot be reached")
-        break
-
-    rgbFrame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-    processedFrame = detectFaces(rgbFrame)
-    displayFrame = cv2.cvtColor(processedFrame, cv2.COLOR_RGB2BGR)
-
-    cv2.imshow("CameraOutput", displayFrame)
-
-    if cv2.waitKey(1) == ord("q"):
-        break
-
-videoCapture.release()
-cv2.destroyAllWindows()
+if __name__ == "__main__":
+    main()

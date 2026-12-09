@@ -10,8 +10,17 @@ venv/
 # Environment variables
 .env
 
+# Local SQLite backups may contain student and face-recognition data
+development/backups/
+
 # IDE
-.vscode/
+.vscode/*
+!.vscode/
+.vscode/*
+!.vscode/extensions.json
 
 # Testing
 .pytest_cache/
+
+PROJECT_EXPLANATION.txt
+USER_GUIDE.txt

@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "bierner.markdown-mermaid",
+    "detachhead.basedpyright",
+    "esbenp.prettier-vscode",
+    "ms-python.debugpy",
+    "ms-python.python",
+    "ms-python.vscode-python-envs",
+    "pkief.material-icon-theme",
+    "qwtel.sqlite-viewer",
+    "ritwickdey.liveserver",
+    "usernamehw.errorlens"
+  ]
+}
